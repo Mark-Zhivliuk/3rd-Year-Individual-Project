@@ -1,0 +1,48 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "python.defaultInterpreterPath": "${userHome}/miniconda3/envs/elec0036/bin/python",
+    "python.analysis.diagnosticMode": "workspace",
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.executeInFileDir": true,
+    "code-runner.executorMap": {
+        "python": "\"$HOME/miniconda3/envs/elec0036/bin/python\" -u"
+    },
+    "code-runner.fileDirectoryAsCwd": true,
+    "code-runner.ignoreSelection": true,
+    "code-runner.saveFileBeforeRun": true,
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/../Detector/Shared",
+        "${workspaceFolder}/../Detector/CSV",
+        "${workspaceFolder}/../Detector/Binary",
+        "${workspaceFolder}/../Detector/Original"
+    ],
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/../Collector/88-byte/Code",
+        "${workspaceFolder}/../Detector/CSV",
+        "${workspaceFolder}",
+        "${workspaceFolder}/Review"
+    ],
+    "code-runner.respectShebang": false,
+    "code-runner.executorMapByGlob": {
+        "detector_csv.cpp": "cd $dir && /usr/bin/make -C ../.. csv",
+        "detector.cpp": "cd $dir && /usr/bin/make -C ../.. build",
+        "detector_original.cpp": "cd $dir && /usr/bin/make -C ../.. original",
+        "detector_binary.cpp": "cd $dir && /usr/bin/make -C ../.. binary",
+        "benchmark.cpp": "cd $dir && /usr/bin/make -C .. timings",
+        "fee_sweep.cpp": "cd $dir && /usr/bin/make -C .. fees",
+        "decision.cpp": "cd $dir && /usr/bin/make -C ../.. binary",
+        "decision.hpp": "cd $dir && /usr/bin/make -C ../.. binary",
+        "csv_route.cpp": "cd $dir && /usr/bin/make -C ../.. csv",
+        "csv_route.hpp": "cd $dir && /usr/bin/make -C ../.. csv",
+        "detector.hpp": "cd $dir && /usr/bin/make -C ../.. build",
+        "replay_schema.cpp": "cd $dir && /usr/bin/make -C ../.. build",
+        "replay_schema.hpp": "cd $dir && /usr/bin/make -C ../.. build"
+    },
+    "C_Cpp.default.compilerPath": "/usr/bin/clang++",
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/.DS_Store": true
+    }
+}

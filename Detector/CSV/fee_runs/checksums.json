@@ -1,0 +1,26 @@
+{
+  "0.005": {
+    "signals": "08877376eae310a9019f4f411da15016a0b2be1913b157c73248fb4a6263d605",
+    "summary": "ee88d59b2fdd5efb83912bbf2393bfd1043d99e01dca9b00a104a0383ae906fe"
+  },
+  "0.01": {
+    "signals": "c29277ba541d1b56e0556634280b63118c0e42a5e5db01d07138cf0ddd1d2222",
+    "summary": "e6b4625ea8e4f579b74bd3652b74ba2ed18f17789378a9abf0683d8ee148e18b"
+  },
+  "0.1": {
+    "signals": "39ecdd5e072f9fb7341de686c37e2ebbeddb49b0c9d19c773b2f553f57190543",
+    "summary": "55e23c6d9f7ec39c5ddc93c70f8960a95d2d7f9b1387c26b3b6a2961a3dc507c"
+  },
+  "0.26": {
+    "signals": "39ecdd5e072f9fb7341de686c37e2ebbeddb49b0c9d19c773b2f553f57190543",
+    "summary": "4279f7462a90085f442168a8ccd01ee5c9d7c1520e79408d9d55b243ebbbc6a5"
+  },
+  "0.8": {
+    "signals": "39ecdd5e072f9fb7341de686c37e2ebbeddb49b0c9d19c773b2f553f57190543",
+    "summary": "61e22b209520b48013ca1a6ebe7083754a828594e4a3156a3e78643cf61e108f"
+  },
+  "0": {
+    "signals": "14dc0fabf797dee23748aef47e0d0b57dacd7448a9a339a96143b1f08cca2e09",
+    "summary": "4840e606da6a1703df65445ba4dde9ac96b7e3e2719b65ac73d3d0b729818642"
+  }
+}

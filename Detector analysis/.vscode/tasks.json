@@ -1,0 +1,115 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Plot current Python file (elec0036)",
+            "type": "process",
+            "command": "${userHome}/miniconda3/envs/elec0036/bin/python",
+            "args": [
+                "-u",
+                "${file}"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "Plot all 14 figures (elec0036)",
+            "type": "process",
+            "command": "${userHome}/miniconda3/envs/elec0036/bin/python",
+            "args": [
+                "-u",
+                "${workspaceFolder}/plot_all.py"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "Verify CSV and binary decisions",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "compare"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/.."
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Analysis · replay fees and plot profit",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "fees",
+                "RECORDING=${input:recording}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/.."
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Measure CPU and refresh figures",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "timings"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/.."
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        }
+    ],
+    "inputs": [
+        {
+            "id": "recording",
+            "type": "pickString",
+            "description": "A = 3 December, B = 16 November",
+            "options": [
+                "A",
+                "B"
+            ],
+            "default": "A"
+        }
+    ]
+}

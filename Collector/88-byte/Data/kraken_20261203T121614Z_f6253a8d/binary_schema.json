@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "record_bytes": 88,
+  "struct_format": "<QQQQQIIIIQQQQ",
+  "byte_order": "little",
+  "records": 234959,
+  "header_bytes": 0,
+  "price_scale": 100000000,
+  "quantity_scale": 100000000,
+  "rounding": "none: inexact values and uint64 overflow are rejected",
+  "pair_ids": {
+    "0": "BTC/USD",
+    "1": "ETH/BTC",
+    "2": "ETH/USD"
+  },
+  "fields": [
+    {
+      "name": "sequence",
+      "offset": 0,
+      "type": "uint64"
+    },
+    {
+      "name": "message_sequence",
+      "offset": 8,
+      "type": "uint64"
+    },
+    {
+      "name": "receive_utc_ns",
+      "offset": 16,
+      "type": "uint64"
+    },
+    {
+      "name": "receive_monotonic_ns",
+      "offset": 24,
+      "type": "uint64"
+    },
+    {
+      "name": "exchange_timestamp_ns",
+      "offset": 32,
+      "type": "uint64"
+    },
+    {
+      "name": "connection_id",
+      "offset": 40,
+      "type": "uint32"
+    },
+    {
+      "name": "pair_id",
+      "offset": 44,
+      "type": "uint32"
+    },
+    {
+      "name": "flags",
+      "offset": 48,
+      "type": "uint32"
+    },
+    {
+      "name": "reserved",
+      "offset": 52,
+      "type": "uint32"
+    },
+    {
+      "name": "bid",
+      "offset": 56,
+      "type": "uint64"
+    },
+    {
+      "name": "ask",
+      "offset": 64,
+      "type": "uint64"
+    },
+    {
+      "name": "bid_qty",
+      "offset": 72,
+      "type": "uint64"
+    },
+    {
+      "name": "ask_qty",
+      "offset": 80,
+      "type": "uint64"
+    }
+  ],
+  "flags": "bit 0: snapshot; remaining bits zero",
+  "reserved": 0,
+  "missing_exchange_timestamp": 0,
+  "replay_rule": "Preserve sequence order. On connection_id change clear all three cached quotes; wait for all three snapshots before evaluating the triangle.",
+  "binary_sha256": "11ccfd829a0475b71ddc657c7748e0a8d57657127bc5d01b42cc804f32b1cd03",
+  "source_csv_sha256": "845e01737ac9903c6c693210a85bfc182cff6a6d2a74662d4ef06784b9c98ea7"
+}

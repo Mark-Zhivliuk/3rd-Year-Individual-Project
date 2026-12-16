@@ -1,0 +1,229 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Binary detector · run December at 0.8% per leg",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "binary"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Binary detector · run December at zero fees",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "binary",
+                "FEE=0"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "CSV detector · run December at 0.8% per leg",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "csv"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Original detector · run December at 0.8% per leg",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "original"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Detectors · build all three",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "build"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Detectors · run offline tests",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "test"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Analysis · check binary vs CSV at six fees",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "compare",
+                "RECORDING=${input:recording}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Analysis · replay fees and plot profit",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "fees",
+                "RECORDING=${input:recording}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Analysis · remeasure CPU and refresh charts",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "timings",
+                "RECORDING=${input:recording}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Analysis · plot all 14 figures",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "figures",
+                "RECORDING=${input:recording}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Python · run current file (elec0036)",
+            "type": "process",
+            "command": "${userHome}/miniconda3/envs/elec0036/bin/python",
+            "args": [
+                "-u",
+                "${file}"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+            "id": "recording",
+            "type": "pickString",
+            "description": "A = 3 December, B = 16 November",
+            "options": [
+                "A",
+                "B"
+            ],
+            "default": "A"
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+name: elec0036
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  # analysis of recordings and detector output
+  - numpy
+  - pandas
+  - matplotlib
+  - ipykernel
+  - pip
+  - pip:
+      # collector dependencies (kept in requirements.txt)
+      - -r requirements.txt

@@ -1,0 +1,43 @@
+# Coursework and project reports
+*.pdf
+*.doc
+*.docx
+*.pptx
+*Report*
+*report*
+/Detector analysis/Review/*.md
+*.zip
+
+# Local environment and build outputs
+.DS_Store
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+*.o
+*.tmp
+*.dSYM/
+/Detector/Binary/detector_binary
+/Detector/Original/detector
+/Detector/CSV/detector
+/Detector analysis/benchmark
+/Detector analysis/fee_sweep
+
+# Local captures, logs, replay output and charts
+/Collector/88-byte/Data/*/*
+!/Collector/88-byte/Data/kraken_20261116T200138Z_fb0f15f2/quotes.csv
+!/Collector/88-byte/Data/kraken_20261116T200138Z_fb0f15f2/quotes.bin
+!/Collector/88-byte/Data/kraken_20261116T200138Z_fb0f15f2/binary_schema.json
+!/Collector/88-byte/Data/kraken_20261203T121614Z_f6253a8d/quotes.bin
+!/Collector/88-byte/Data/kraken_20261203T121614Z_f6253a8d/binary_schema.json
+/Detector/**/*.csv
+/Detector/**/*.bin
+/Detector/CSV/fee_runs/summary_*.txt
+/Detector analysis/data/*/*
+/Detector analysis/figures/*/*
+/Detector analysis/inputs/*/*
+/Detector analysis/custom_figures/
+/Detector analysis/Review/*.png
+!.gitkeep
+!/Detector/Original/one-fill-baseline.zip

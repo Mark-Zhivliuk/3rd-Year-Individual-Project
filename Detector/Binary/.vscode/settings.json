@@ -1,0 +1,20 @@
+{
+    "python.defaultInterpreterPath": "${userHome}/miniconda3/envs/elec0036/bin/python",
+    "code-runner.executorMap": {
+        "python": "\"$HOME/miniconda3/envs/elec0036/bin/python\" -u"
+    },
+    "code-runner.fileDirectoryAsCwd": true,
+    "code-runner.ignoreSelection": true,
+    "code-runner.saveFileBeforeRun": true,
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.compilerPath": "/usr/bin/clang++",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/../../Collector/88-byte/Code",
+        "${workspaceFolder}/../../Detector/CSV"
+    ],
+    "code-runner.executorMapByGlob": {
+        "detector_binary.cpp": "cd $dir && /usr/bin/make -C ../.. binary",
+        "decision.cpp": "cd $dir && /usr/bin/make -C ../.. binary",
+        "decision.hpp": "cd $dir && /usr/bin/make -C ../.. binary"
+    }
+}

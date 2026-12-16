@@ -1,0 +1,48 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Binary detector · run December at 0.8% per leg",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "binary"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/../.."
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Binary detector · run December at zero fees",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "binary",
+                "FEE=0"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/../.."
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        }
+    ]
+}

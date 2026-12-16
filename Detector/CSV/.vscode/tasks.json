@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build and replay CSV detector",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "csv"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/../.."
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Current Python file (elec0036)",
+            "type": "debugpy",
+            "request": "launch",
+            "python": "${userHome}/miniconda3/envs/elec0036/bin/python",
+            "program": "${file}",
+            "cwd": "${fileDirname}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "All 14 figures (elec0036)",
+            "type": "debugpy",
+            "request": "launch",
+            "python": "${userHome}/miniconda3/envs/elec0036/bin/python",
+            "program": "${workspaceFolder}/Detector analysis/plot_all.py",
+            "cwd": "${workspaceFolder}/Detector analysis",
+            "console": "integratedTerminal"
+        }
+    ]
+}
